@@ -1,0 +1,93 @@
+{
+  "n": 6172,
+  "base_rate": 0.4551198963058976,
+  "cv_accuracy": {
+    "corels_fig3_rule_list": {
+      "mean": 0.6668859131511173,
+      "sd": 0.01980056827250386
+    },
+    "sparse_logreg_L1": {
+      "mean": 0.6801752398336245,
+      "sd": 0.017367482648004737
+    },
+    "tree_depth3": {
+      "mean": 0.6733683708097958,
+      "sd": 0.01674133992070422
+    },
+    "logreg_full": {
+      "mean": 0.6809840390657372,
+      "sd": 0.01750300480434359
+    },
+    "random_forest": {
+      "mean": 0.6792082998956219,
+      "sd": 0.02151860070884553
+    },
+    "gbm": {
+      "mean": 0.6837427158240363,
+      "sd": 0.01993971593719892
+    },
+    "xgboost": {
+      "mean": 0.67758598081331,
+      "sd": 0.02010855948956297
+    },
+    "compas_decile_ge5": {
+      "mean": 0.6607273423444687,
+      "sd": 0.011882067102248184
+    }
+  },
+  "rashomon": {
+    "selection": "validation accuracy",
+    "best_sparse_val_acc": 0.6998456790123457,
+    "ref_test_acc": 0.6841252699784017,
+    "eps_0.005": {
+      "models_in_set": 7,
+      "ambiguity": 0.11609071274298056,
+      "discrepancy": 0.07019438444924406,
+      "people_flipped": 215,
+      "test_people": 1852,
+      "test_acc_range": [
+        0.6754859611231101,
+        0.6841252699784017
+      ],
+      "size_range": [
+        7,
+        14
+      ]
+    },
+    "eps_0.01": {
+      "models_in_set": 27,
+      "ambiguity": 0.24298056155507558,
+      "discrepancy": 0.10367170626349892,
+      "people_flipped": 450,
+      "test_people": 1852,
+      "test_acc_range": [
+        0.6684665226781857,
+        0.6841252699784017
+      ],
+      "size_range": [
+        6,
+        14
+      ]
+    },
+    "flip_rate_by_race_eps_0.01": {
+      "African-American": 0.26187961985216474,
+      "Caucasian": 0.21947449768160743,
+      "Hispanic": 0.2246376811594203
+    },
+    "eps_0.02": {
+      "models_in_set": 107,
+      "ambiguity": 0.42062634989200864,
+      "discrepancy": 0.15010799136069114,
+      "people_flipped": 779,
+      "test_people": 1852,
+      "test_acc_range": [
+        0.6587473002159827,
+        0.6852051835853131
+      ],
+      "size_range": [
+        3,
+        14
+      ]
+    }
+  }
+}

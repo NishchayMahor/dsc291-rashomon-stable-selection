@@ -4,6 +4,8 @@
 > We built this after presenting Lipton, *The Mythos of Model Interpretability* (2016), and Rudin, *Stop Explaining Black Box Machine Learning Models for High Stakes Decisions* (2019), in class on Nov 19, 2026.
 > It gives you a research question, a consolidated and checked reading list ([RESEARCH.md](RESEARCH.md)), and a baseline that runs end to end in about 30 seconds, so a project can start from experiments instead of setup. Fork it, change the question, make it yours.
 
+> **Critical review code.** The [`critical-review/`](critical-review/) folder holds the experiments behind my DSC 291 critical review of Rudin (2019): the presentation's experiments and three follow-ups, one of which (stability-aware selection on COMPAS) is a first test of this project's question.
+
 ## Quickstart
 Python 3.10 to 3.12.
 ```bash

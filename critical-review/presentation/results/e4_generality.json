@@ -1,0 +1,36 @@
+{
+  "german": {
+    "n": 1000,
+    "base_rate": 0.7,
+    "cv_accuracy": {
+      "sparse_logreg_L1": 0.705,
+      "tree_depth3": 0.702,
+      "logreg_full": 0.75,
+      "gbm": 0.762,
+      "xgboost": 0.754
+    },
+    "rashomon_eps_0.01": {
+      "models_in_set": 3,
+      "ambiguity": 0.12666666666666668,
+      "discrepancy": 0.12333333333333334,
+      "test_people": 300
+    }
+  },
+  "adult": {
+    "n": 32561,
+    "base_rate": 0.2408095574460244,
+    "cv_accuracy": {
+      "sparse_logreg_L1": 0.8437,
+      "tree_depth3": 0.8251,
+      "logreg_full": 0.8509,
+      "gbm": 0.8663,
+      "xgboost": 0.8721
+    },
+    "rashomon_eps_0.01": {
+      "models_in_set": 30,
+      "ambiguity": 0.14556249360221107,
+      "discrepancy": 0.05742655338315078,
+      "test_people": 9769
+    }
+  }
+}

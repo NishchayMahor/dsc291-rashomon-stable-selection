@@ -1,0 +1,99 @@
+{
+  "agree_rate": 0.8482721382289417,
+  "shap_top2_uses_feature_rule_ignores": 0.11555075593952484,
+  "cases": [
+    {
+      "person": {
+        "age": 57,
+        "priors": 12,
+        "juv_fel": 0,
+        "juv_misd": 0,
+        "juv_other": 0,
+        "male": 1,
+        "felony": 0
+      },
+      "true": 0,
+      "rule_pred": 1,
+      "rule_reason": "more than 3 priors",
+      "xgb_pred": 0,
+      "shap_top3": [
+        [
+          "priors",
+          1.189
+        ],
+        [
+          "age",
+          -1.096
+        ],
+        [
+          "juv_other",
+          -0.059
+        ]
+      ]
+    },
+    {
+      "person": {
+        "age": 22,
+        "priors": 1,
+        "juv_fel": 0,
+        "juv_misd": 0,
+        "juv_other": 0,
+        "male": 1,
+        "felony": 1
+      },
+      "true": 1,
+      "rule_pred": 0,
+      "rule_reason": "no rule fired -> no arrest",
+      "xgb_pred": 1,
+      "shap_top3": [
+        [
+          "age",
+          0.8
+        ],
+        [
+          "priors",
+          -0.408
+        ],
+        [
+          "male",
+          0.109
+        ]
+      ]
+    },
+    {
+      "person": {
+        "age": 21,
+        "priors": 0,
+        "juv_fel": 0,
+        "juv_misd": 0,
+        "juv_other": 0,
+        "male": 1,
+        "felony": 0
+      },
+      "true": 0,
+      "rule_pred": 0,
+      "rule_reason": "no rule fired -> no arrest",
+      "xgb_pred": 0,
+      "shap_top3": [
+        [
+          "age",
+          0.913
+        ],
+        [
+          "priors",
+          -0.682
+        ],
+        [
+          "felony",
+          -0.141
+        ]
+      ]
+    }
+  ],
+  "surrogate": {
+    "coef_black_with_age_priors_controls": 0.5859773200583597,
+    "acc_with_race": 0.7508101101749838,
+    "acc_without_race": 0.7564808813998704,
+    "note": "a nonzero race coefficient in a surrogate does not show COMPAS uses race; it can come from features COMPAS uses that we do not have (Rudin's point)"
+  }
+}

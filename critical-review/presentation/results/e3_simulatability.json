@@ -1,0 +1,26 @@
+[
+  {
+    "model": "dense logistic, 120 engineered features",
+    "acc": 0.6836,
+    "terms": 104,
+    "hand_steps": 208
+  },
+  {
+    "model": "sparse logistic (L1)",
+    "acc": 0.6733,
+    "terms": 8,
+    "hand_steps": 16
+  },
+  {
+    "model": "decision tree, depth 3",
+    "acc": 0.6674,
+    "terms": 7,
+    "hand_steps": 3
+  },
+  {
+    "model": "CORELS rule list (Rudin Fig. 3)",
+    "acc": 0.669,
+    "terms": 3,
+    "hand_steps": 3
+  }
+]
